@@ -8,3 +8,10 @@ Java 25, IntelliJ IDEA.
 | 2. Город | src/lesson02/task2 | готово |
 | 3. Страна | src/lesson02/task3 | готово |
 | 4. Дробь | src/lesson02/task4 | готово |
+| 5. Максимум из трёх | src/lesson02/task5 | готово |
+| 6. Минимум из пяти | src/lesson02/task6 | готово |
+| 7. Среднее в массиве | src/lesson02/task7 | готово |
+| 8. Максимум в массиве | src/lesson02/task8 | готово |
+| 9. Минимум в массиве | src/lesson02/task9 | готово |
+| 10. Сортировка массива | src/lesson02/task10 | готово |
+| 11. Двоичный поиск | src/lesson02/task11 | готово |
