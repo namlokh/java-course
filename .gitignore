@@ -31,3 +31,6 @@ replay_pid*
 # System files
 .DS_Store
 Thumbs.db
+
+# Папка с картинками, которую создаёт сервер
+images/
