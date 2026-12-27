@@ -3,7 +3,7 @@ package lesson06.task2;
 import java.io.*;
 import java.net.Socket;
 
-// тоже tcp, потому что это передача файла
+//тоже tcp, потому что это передача файла
 public class AcceptFile {
     public static File save(Socket client, File dir) throws IOException {
         try (DataInputStream in = new DataInputStream(client.getInputStream())) {
@@ -11,7 +11,7 @@ public class AcceptFile {
             long size = in.readLong();
 
             String ext = name.substring(name.lastIndexOf("."));
-            String newName = System.currentTimeMillis() + ext; // новое имя по времени
+            String newName = System.currentTimeMillis() + ext;
             File result = new File(dir, newName);
 
             try (FileOutputStream out = new FileOutputStream(result)) {

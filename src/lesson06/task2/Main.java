@@ -28,13 +28,12 @@ public class Main extends JFrame {
 
         add(new JScrollPane(list), BorderLayout.CENTER);
 
-        // сервер слушает в отдельном потоке
         new Thread(() -> {
             try (ServerSocket server = new ServerSocket(8888)) {
                 System.out.println("сервер запустился");
                 while (true) {
                     Socket client = server.accept();
-                    // на каждого клиента — свой поток
+                    //на каждого клиента идет свой поток
                     new Thread(() -> {
                         try {
                             File saved = AcceptFile.save(client, folder);

@@ -46,7 +46,7 @@ public class Main extends JFrame {
             return;
         }
 
-        // отправляю в отдельном потоке, чтобы окно не зависло
+        //отправляю в отдельном потоке, чтобы окно не зависло
         new Thread(() -> {
             try {
                 SendFile.send(picked);
